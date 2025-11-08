@@ -1,0 +1,9 @@
+[requires]
+libssh/0.11.2
+
+[generators]
+CMakeDeps
+CMakeToolchain
+
+[layout]
+cmake_layout
